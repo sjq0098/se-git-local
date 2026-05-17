@@ -1,4 +1,4 @@
-"""计算器模块"""
+"""计算器模块 - v1.1 增加幂运算"""
 class Calculator:
     def add(self, a, b):
         return a + b
@@ -13,3 +13,7 @@ class Calculator:
         if b == 0:
             raise ValueError("除数不能为零")
         return a / b
+
+    def power(self, a, b):
+        """幂运算"""
+        return a ** b
